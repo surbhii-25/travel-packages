@@ -1,0 +1,32 @@
+extends ../layout/index.pug 
+block slider 
+    .slider 
+        h1 Rio de Janeiro 
+        em adventure
+
+block content 
+    main.container.mt-5 
+        h2.text-center.mb-5 About Us 
+        .row.mb-5 
+            .col-md-6
+                p Mauris sed laoreet enim. Etiam interdum sem ac laoreet vestibulum. Duis et porttitor lacus, ut posuere libero. Etiam vestibulum tincidunt venenatis. Ut non quam sit amet orci eleifend faucibus. 
+                p Etiam rutrum sagittis mi, ut facilisis ipsum condimentum non. Aenean et orci accumsan, commodo arcu sit amet, pulvinar leo. Aliquam ac neque fermentum, ultrices orci sed, elementum dolor.
+            .col-md-6
+                img(src="/img/about_home.jpg", alt="About Us Image", class="img-fluid")
+    .container
+        h2.text-center.mb-5 Upcoming Travels
+        include ../layout/partials/travels
+
+    .discount 
+        .container
+            .row
+                .col-md-6
+                    .content 
+                        h3 5% OFF 
+                        p.title Travelto Canada 
+                        p.date 20th August 2026 - 28th August 2026
+                        p.price $2,500 USD
+
+    .container
+        h2.text-center.my-5 Testimonials
+        include ../layout/partials/testimonials
