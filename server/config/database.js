@@ -1,6 +1,8 @@
 const Sequelize = require('sequelize');
 
-module.exports = new Sequelize(process.env.DATABASE_URL,{
+module.exports = new Sequelize('travelagency','root','root',{
+    host: '127.0.0.1',
+    port: 3306,
     dialect: 'mysql',
     pool: {
         max: 5,
@@ -11,4 +13,4 @@ module.exports = new Sequelize(process.env.DATABASE_URL,{
     define: {
         timestamps:false
     }
-    })
+})
